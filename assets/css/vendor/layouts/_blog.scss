@@ -1,0 +1,287 @@
+#sidebar {
+    text-decoration: none;
+    background: #fdfdfd;
+
+    .card-widget {
+        border: 1px solid $border-color;
+
+        .widget-title {
+            color: map-get($colors, 'primary');
+            margin-top: 1rem;
+
+        }
+
+        .ri-menu-line {
+            float: left;
+            margin-top: -2.7rem;
+            margin-left: -.7rem;
+            font-size: 25px;
+            font-weight: bold;
+            -webkit-text-stroke: 2px;
+            color: map-get($colors, 'primary');
+
+
+        }
+
+        >ul>li {
+            border: 1px solid $border-color;
+            background: $border-color ;
+            border-radius: $border-radius;
+            margin: .7rem;
+
+
+            span {
+                float: left;
+                margin-left: .5rem;
+
+            }
+
+            &:hover {
+                background: map-get($colors, 'primary');
+            }
+        }
+
+        .categories {
+
+            list-style: none;
+            line-height: 2rem;
+
+            ul li {
+                list-style: none;
+                color: $text-muted;
+
+                span {
+                    margin: .5rem;
+                    font-size: 15px;
+                    color: map-get($colors, 'secondary');
+                }
+
+                &:hover {
+                    background: map-get($colors, 'primary');
+                    border-radius: $border-radius;
+                }
+            }
+        }
+    }
+
+    .sortbyAlpabeth {
+
+        li {
+            list-style: none;
+        }
+
+        :first-child {
+            display: flex;
+            flex-wrap: wrap;
+            gap: .5rem;
+
+            button {
+                width: 30px;
+                height: 30px;
+                border-radius: $border-radius;
+                border: none;
+                justify-content: center;
+
+                &:hover {
+                    background: map-get($colors, 'primary');
+                    border: none;
+                    transition: 170ms;
+
+                }
+            }
+        }
+
+        ul:nth-child(2) {
+            margin-top: 2rem;
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: .5rem;
+
+            li {
+
+                &::before {
+                    content: '';
+                    width: 5px;
+                    height: 5px;
+                    border-radius: 50%;
+                    position: absolute;
+                    background: #9f9d9d;
+                    margin-right: -1.3rem;
+                    margin-top: .8rem;
+                }
+
+                :hover {
+                    color: map-get($colors, 'primary');
+                    transition: 170ms;
+
+                    //////////////defect
+                    &::before {
+                        color: map-get($colors, 'primary');
+                    }
+                }
+            }
+        }
+    }
+
+    .sortbyOption {
+        margin: 0;
+        padding: 0;
+
+        li {
+            list-style: none;
+        }
+
+        ul:first-child {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            width: 104%;
+            margin-top: 2rem;
+            margin-right: -.5rem;
+
+            button {
+                width: 155px;
+                height: 50px;
+                border: 1px solid $border-color;
+                text-align: center;
+                align-content: center;
+            }
+
+            :hover {
+                background: $border-color;
+                transition: 150ms;
+            }
+        }
+
+        ul:nth-child(2) {
+            margin: -.6rem;
+            line-height: 4rem;
+            margin-top: -.1rem;
+
+            li {
+                margin-right: -2.4rem;
+                border-top: 1px solid $border-color;
+
+                &:hover {
+                    background: map-get($colors, 'primary');
+                    transition: 150ms;
+                }
+            }
+        }
+    }
+    @media (max-width : 768px) {
+    .sortbyOption{
+       ul:first-child {
+        
+            button{
+                width: 8rem;
+            }
+       }
+    }
+}
+
+    .advertising {
+        width: 90%;
+    }
+
+    .tablists {
+        line-height: 2rem;
+
+        span {
+            border: 1px solid $border-color;
+            display: block;
+            margin-bottom: 20px;
+
+            &:hover {
+                background: map-get($colors, 'primary');
+            }
+
+        }
+
+    }
+
+    .banner {
+
+        a:first-child {
+            margin-top: 2rem;
+        }
+
+        a:nth-child(2) {
+            width: 140%;
+            margin: auto;
+
+            img {
+                border-radius: 40px;
+                margin-top: 2.3rem;
+            }
+
+            &:hover {}
+        }
+    }
+
+    .socialMedia {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        i {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            font-size: 25px;
+            background: $border-color;
+            justify-content: center;
+            align-items: center;
+            display: flex;
+            margin-top: 1rem;
+
+        }
+
+        span,
+        h5 {
+            width: 100px;
+            margin: auto;
+            display: flex;
+        }
+
+        h5 {
+            margin-top: -2.4rem;
+        }
+
+        span {
+            color: #9f9d9d;
+        }
+
+        .facebook:hover {
+            background-color: #3381dd;
+        }
+
+        .twitter:hover {
+            background-color: #9ad2f6;
+        }
+
+        .google:hover {
+            background-color: #f52f2f;
+        }
+
+        .rss:hover {
+            background-color: #eb8815;
+        }
+
+        .instagram:hover {
+            background-color: #FC466B;
+        }
+
+        .youtube:hover {
+            background-color: #fe3535;
+        }
+
+        .aparat:hover {
+            background-color: #ec4ba9;
+        }
+
+        .send:hover {
+            background-color: #69a0f1;
+        }
+
+    }
+}

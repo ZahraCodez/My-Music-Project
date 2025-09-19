@@ -1,0 +1,82 @@
+#header {
+    padding-top: 1rem;
+    background: #fdfdfd;
+
+    &::after {
+        content: '';
+        border-top: 2px dotted $border-color;
+        border-bottom: 2px dotted $border-color;
+        height: 1rem;
+        display: block;
+        margin-top: 1rem;
+
+    }
+
+    .menu {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        display: flex;
+        align-items: center;
+        text-align: center;
+        transition: 150ms;
+
+        >li {
+            &:not(:last-child) {
+                border-left: 1px solid $border-color;
+                margin-inline-end: 1rem;
+                padding-inline-end: 1rem;
+            }
+
+            &:hover:not(:last-child) {
+                color: map-get($colors, 'primary');
+            }
+
+        }
+    }
+
+    .searchform {
+        background-color: $border-color;
+        border-radius: .25rem;
+        border: none;
+        :focus{
+            outline: none;
+            box-shadow: none;
+        }
+    }
+
+    .form-control,
+    btn {
+        border: none;
+        width: 50px;
+        background: transparent;
+        
+    }
+
+    .btn {
+        height: 50px;
+    }
+
+}
+@media (max-width:768px) {
+    #header{
+        img{
+            width: 10rem;
+        }
+        .menu{
+            font-size:.6rem;
+            font-weight: 600;
+            gap: -0;
+            .btn{
+                width: 10rem;
+                font-size: .6rem;
+                height: 2.5rem;
+                
+            }
+        }
+        .searchform{
+             height: 3rem;
+        }
+    }
+    
+}

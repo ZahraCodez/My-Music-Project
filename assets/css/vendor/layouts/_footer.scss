@@ -1,0 +1,52 @@
+   #footersit {
+       span {
+           color: white;
+           font-size: 25px;
+           font-weight: 700;
+           display: flex;
+           justify-content: center;
+           margin-right: 13rem;
+           margin-top: 1.3rem;
+       }
+
+       p {
+           font-size: 10px;
+           color: white;
+           line-height: 1rem;
+           margin-top: 1rem;
+
+           strong {
+               line-height: 1.4rem;
+           }
+       }
+
+       img {
+           width: 25%;
+           margin-right: 8rem;
+           margin-top: .8rem;
+           filter: brightness(60%);
+
+       }
+   }
+   @media (max-width:768px) {
+    #footersit {
+       span {
+           font-size: 25px;
+           margin-right: 1rem;
+           margin-top: 4rem;
+       }
+
+       p {
+           width: 170px;
+           margin-top: 1rem;
+
+       }
+
+       img {
+           width: 100px;
+           margin-right: -.1px;
+           margin-top: 4rem;
+
+       }
+   }
+}

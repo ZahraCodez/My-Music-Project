@@ -1,0 +1,310 @@
+main {
+    background: #fdfdfd;
+
+    .Advertising-box {
+        height: 100px;
+        align-content: center;
+        font-size: 30px;
+        margin-top: 1rem;
+
+        div {
+            height: 70px;
+            align-content: center;
+            margin-right: 1rem;
+            margin-left: 1rem;
+
+        }
+    }
+
+    .breadcrumb {
+        display: flex;
+        list-style: none;
+        gap: 1rem;
+        width: 70%;
+        box-shadow: 0 5px 10px rgb(222, 221, 221);
+        background: #ffffff;
+
+        li {
+            margin: .2rem;
+        }
+
+    }
+
+    @media (max-width:768px) {
+        .breadcrumb {
+            width: 25rem;
+            height: 1.5rem;
+            margin-top: -5rem;
+
+            li {
+                margin-left: 1.3rem;
+                margin-right: -2rem;
+            }
+        }
+    }
+
+    .card {
+        box-shadow: 0 5px 10px rgb(222, 221, 221);
+        background: #ffffff;
+
+        .header-card {
+            h3 {
+                &::before {
+                    content: 'ز';
+                    position: absolute;
+                    width: 27px;
+                    height: 27px;
+                    border-radius: 50%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    padding-bottom: .9rem;
+                    font-size: 30px;
+                    background: map-get($colors, 'primary');
+                    color: white;
+                    margin-right: -2rem;
+                    margin-top: -.5rem;
+                }
+
+                font-size: 15px;
+                margin-right: 3rem;
+            }
+
+            button {
+                border: 1px solid var(--primary-color);
+                background: transparent;
+                width: 3rem;
+                height: 2rem;
+                border-radius: $border-radius;
+                margin-top: -.7rem;
+                margin-right: .5rem;
+
+                &:hover {
+                    background: map-get($colors, 'primary' );
+                    color: white;
+                }
+            }
+
+            .score-card {
+                margin-right: 2rem;
+                position: absolute;
+                left: 0;
+                margin-left: 2rem;
+                margin-top: -1rem;
+
+                span {
+                    font-size: 35px;
+                }
+
+                h4 {
+                    text-align: center;
+                }
+            }
+        }
+
+        img {
+            display: block;
+            margin: auto;
+            margin-top: 3rem;
+            width: 65%;
+            height: auto;
+        }
+
+        .lorem-card {
+            font-size: 15px;
+            line-height: 1.8rem;
+            width: 95%;
+            margin: auto;
+        }
+
+        hr {
+            margin-top: 3rem;
+        }
+
+        .footer-card {
+            margin-top: 2rem;
+            height: 4rem;
+            align-content: center;
+            border: none;
+
+            span {
+                margin: 2rem;
+                font-size: 12px;
+
+                i {
+                    margin: .4rem;
+                    color: map-get($colors, 'primary');
+                }
+
+            }
+
+            button {
+                background: map-get($colors, 'primary');
+                border: none;
+                border-radius: 1px;
+                position: absolute;
+                left: 0;
+                margin-left: 4.4rem;
+                height: 35px;
+                width: 100px;
+                color: white;
+            }
+
+            a {
+                background: $text-muted;
+                position: absolute;
+                left: 0;
+                margin-left: 1.8rem;
+                width: 2.3rem;
+                height: 2.2rem;
+                text-align: center;
+
+                i {
+                    font-size: 30px;
+                    color: white;
+                    display: flex;
+                    justify-content: center;
+                    position: relative;
+                    top: -.1rem;
+                }
+            }
+
+        }
+
+
+    }
+}
+
+@media (max-width:768px) {
+    .card {
+
+
+        .header-card {
+            h3 {
+                font-size: .7rem;
+                font-weight: 900;
+            }
+
+            button {
+                width: 1.5rem;
+                height: 1.5rem;
+                font-size: 13px;
+            }
+
+        }
+
+        img {
+            width: 90%;
+        }
+
+        .score-card {
+            font-size: 5px;
+
+            span {
+                font-size: 15px !important;
+                margin-right: .5rem;
+            }
+
+            h4 {
+                font-size: 10px;
+                margin-right: .6rem;
+            }
+        }
+
+        .footer-card {
+            margin-top: 1rem;
+            height: 4rem;
+            align-content: center;
+
+
+            span {
+                margin: .5rem;
+                font-size: 12px;
+
+            }
+
+            button {
+
+                height: 1.5rem;
+                width: 5rem;
+
+            }
+
+            a {
+
+                width: 1.5rem;
+                height: 1.5rem;
+
+                i {
+                    font-size: 25px;
+                }
+            }
+
+        }
+
+    }
+}
+
+.numberofpages {
+    margin-top: 2rem;
+    justify-content: center;
+
+    span {
+        margin-top: .3rem;
+        font-size: 20px;
+
+        :hover {
+            color: map-get($colors, 'primary');
+        }
+    }
+
+    li {
+        list-style: none;
+        border: 1px solid var(--primary-color);
+        width: 30px;
+        height: 25px;
+        border-radius: $border-radius;
+        text-align: center;
+        margin: .5rem;
+
+        &:nth-child(7) {
+            background: map-get($colors, 'primary');
+        }
+
+
+    }
+
+    :hover:not(:last-child, :first-child) {
+        background: map-get($colors, 'primary');
+        border: none;
+    }
+
+}
+
+
+
+@media (max-width:768px) {
+    .breadcrumb {
+        max-width: 150%;
+        font-size: 10px;
+    }
+}
+
+@media (max-width:768px) {
+    .card {
+        .header-card {
+            h3 {
+                font-size: 10px;
+            }
+
+            button {
+                width: 10px;
+            }
+
+            .score-card {
+                width: 20px;
+            }
+        }
+    }
+
+}
